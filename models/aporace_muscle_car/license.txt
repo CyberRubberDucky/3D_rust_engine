@@ -1,0 +1,11 @@
+Model Information:
+* title:	Aporace Muscle Car
+* source:	https://sketchfab.com/3d-models/aporace-muscle-car-9b18da6736454ca1aa98ae8b312674fb
+* author:	ErikArnez (https://sketchfab.com/ErikArnez)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Aporace Muscle Car" (https://sketchfab.com/3d-models/aporace-muscle-car-9b18da6736454ca1aa98ae8b312674fb) by ErikArnez (https://sketchfab.com/ErikArnez) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
